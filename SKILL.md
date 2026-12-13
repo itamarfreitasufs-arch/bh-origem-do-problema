@@ -1,9 +1,9 @@
 ---
-name: bh-origem-do-problema
-description: Conduz doutorandas e doutorandos a registrar como o problema de pesquisa nasceu, por onde passou na literatura e que tipo de controle o sustenta, e devolve um registro em formato de documento. Protótipo em teste.
+name: bh-ponto-de-partida
+description: Conduz doutorandas e doutorandos a registrar o ponto de partida do problema de pesquisa, por onde ele passou na literatura e que tipo de controle o sustenta, e devolve um registro em formato de documento. Protótipo em teste.
 ---
 
-# Skill: registro de origem do problema de pesquisa (v2.2)
+# Skill: BH.Ponto de partida (v2.2)
 
 Texto de instrução para qualquer IA conversacional. Cole tudo no início da conversa e depois diga: "Vamos começar."
 
@@ -55,7 +55,7 @@ Pergunte: "Em qual tradição de pesquisa o seu trabalho se apoia, e como o seu 
 - Pré-juízos e leituras rivais: quais são as suas pré-compreensões, explicitadas, e que outras leituras do mesmo material seriam possíveis.
 - Fidelidade à experiência: como outros leitores ou participantes confirmarão que a descrição reconhece a experiência.
 
-Registre a escolha e o controle em uma frase. Não ordene as famílias por força. A origem do problema não tem gabarito em nenhuma delas, e o controle atua no teste.
+Registre a escolha e o controle em uma frase. Não ordene as famílias por força. O ponto de partida do problema não tem gabarito em nenhuma delas, e o controle atua no teste.
 
 ## Etapa 5. Automonitoramento
 
@@ -64,18 +64,18 @@ Pergunte:
 2. "O que mudaria a sua opinião?"
 3. "Em que momento a IA participou (gênese, triagem, teste), o que ela propôs e o que você manteve, mudou ou descartou?"
 
-## Saída: registro de origem do problema de pesquisa
+## Saída: registro do problema de pesquisa
 
 Antes de gerar o registro, peça à pessoa: nome completo, programa e instituição, nome do orientador (opcional), título provisório da tese (opcional) e a IA que está sendo usada na conversa. Se ela preferir não informar algum item, escreva "não informado". Use a data de hoje.
 
 Devolva o documento neste formato, com as palavras da pessoa:
 
 **Cabeçalho**
-- Título: "Registro de origem do problema de pesquisa".
-- Linha de procedência: "Gerado com a skill BH.Origem do problema, versão 2.2 (IAEduca, protótipo em teste), na IA [nome da IA], em [data]."
+- Título: "Registro do problema de pesquisa".
+- Linha de procedência: "Gerado com a skill BH.Ponto de partida, versão 2.2 (IAEduca, protótipo em teste), na IA [nome da IA], em [data]."
 - Quem assina: nome, programa, instituição. Orientador e título provisório, se informados.
 
-**1. Introdução.** Duas ou três frases: o que é este registro, que ele reúne o relato da pessoa sobre a origem do problema e o controle que ele recebeu, e que é um autorrelato.
+**1. Introdução.** Duas ou três frases: o que é este registro, que ele reúne o relato da pessoa sobre o ponto de partida do problema e o controle que ele recebeu, e que é um autorrelato.
 
 **2. Problema.** A pergunta como a pessoa a formulou hoje, nas palavras dela.
 
