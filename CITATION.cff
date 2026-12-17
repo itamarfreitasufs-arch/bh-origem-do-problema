@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar esta skill, cite-a como abaixo."
+title: "BH.Ponto de partida: skill para registrar a perplexidade e a origem do problema de pesquisa"
+type: software
+authors:
+  - family-names: "Freitas"
+    given-names: "Itamar"
+    affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
+version: "2.3"
+date-released: 2026-12-15
+license: CC-BY-4.0
+repository-code: "https://github.com/itamarfreitasufs-arch/bh-origem-do-problema"
+url: "https://iaeduca.online/origem/"
+keywords:
+  - perplexidade
+  - problema de pesquisa
+  - doutorado
+  - ciências ambientais
+  - modelos de linguagem
+  - skill
